@@ -2,7 +2,13 @@
 
 Videojuego educativo 2D *top-down* desarrollado en **Unreal Engine 5.7** con Blueprints y el plugin **PaperZD**.
 
-> Proyecto desarrollado para la asignatura **Electiva II** (Ingeniería en Sistemas, Semestre VII).
+> Proyecto desarrollado para la asignatura **Electiva II** (Ingeniería en Sistemas, Semestre VII — Universidad Cooperativa de Colombia).
+
+## Capturas
+
+| Nivel 1 | Nivel 2 |
+| :---: | :---: |
+| ![Nivel 1](capturas/captura_nivel_1.png) | ![Nivel 2](capturas/captura_nivel_2.png) |
 
 ## Tecnologías y requisitos
 
